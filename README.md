@@ -6,7 +6,7 @@ A tiny, command-line 16-bit OS written in x86 assembly. Boots from a floppy imag
 
 ---
 
-## ✨ Features (Current)
+## Features (Current)
 
 - **DLR** — *Display Last Result* from the calculator after screen clears.
 - **CALC** — integer `ADD` and `MUL` (signed 16-bit).  
@@ -32,7 +32,7 @@ A tiny, command-line 16-bit OS written in x86 assembly. Boots from a floppy imag
 
 ---
 
-## 🧪 Build & Run
+## Build & Run
 
 You need **NASM** and **QEMU** (MSYS2/Windows or Linux/macOS).
 
