@@ -1,6 +1,8 @@
 ; kernel.asm — RS-DOS tiny shell (16-bit real mode)
 ; Assemble: nasm -f bin kernel.asm -o kernel.bin
 ; Boot sector should load this binary starting at 0x1000:0000 and jmp 0x1000:0000
+; Original RS-DOS Made by CharlieB8086
+; T&C's can be located on the RS-DOS GitHub page!
 
 BITS 16
 ORG 0x0000
